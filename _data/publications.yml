@@ -1,3 +1,9 @@
+- citation: 'Johnson KE, Yon GV, Brand SPC, Bernal Zelaya CO, Bayer D, Volkov I,
+    Susswein Z, Magee AF, Gostic KM, English KM, Ghinai I, Hamlet A,
+    **Olesen SW**, Pulliam JRC, Abbott S, Morris DH.
+    Bayesian generative modeling for heterogeneous wastewater data applied to
+    COVID-19 forecasting. *PLOS ONE* (2026).'
+  doi: org/10.1371/journal.pone.0363541
 - citation: 'ES Schrom, F Yang, **SW Olesen**. White paper: Vaccination coverage forecasting. CDC Stacks (2026).'
   url: https://stacks.cdc.gov/view/cdc/263242
 - citation: 'Smith TC, Bart SM, Loh SM, Rothman J, Grubaugh ND, Gardner L,
