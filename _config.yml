@@ -100,12 +100,9 @@ timezone: America/New_York
 
 plugins:
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-redirect-from
 whitelist:
   - jekyll-sitemap
-  - jekyll-gist
-  - jemoji
 
 compress_html:
   clippings: all
