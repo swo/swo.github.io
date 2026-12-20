@@ -38,8 +38,8 @@ This one is excellent. Include notes from
 [wiki](<https://en.wikipedia.org/wiki/Japanese_Tea_Garden_(San_Francisco)>) and
 the book I got.
 
-![Image 1](/files/images/japanese-gardens/san-francisco-1.jpg){:width="50%"}
-![Image 2](/files/images/japanese-gardens/san-francisco-2.jpg){:width="50%"}
+![Image 1](/images/japanese-gardens/san-francisco-1.jpg){:width="50%"}
+![Image 2](/images/japanese-gardens/san-francisco-2.jpg){:width="50%"}
 
 ## Florida, Delray Beach, Morikami
 
@@ -69,7 +69,7 @@ Was this one designed by a Japanese gardener? Impressive if not.
 
 Dry water feature.
 
-![Image 1](/files/images/japanese-gardens/san-jose.jpg){:width="50%"}
+![Image 1](/images/japanese-gardens/san-jose.jpg){:width="50%"}
 
 ## Maryland, Wheaton, Brookside Garden
 

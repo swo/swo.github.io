@@ -49,7 +49,7 @@
   },
   {
     "citation": "M Santiago, **SW Olesen**. White paper: pathogen biomarkers in wastewater, stool, and urine: an informal literature survey. (2022).",
-    "pdf": "/files/papers/ww-pathogen-survey.pdf"
+    "pdf": "/files/ww-pathogen-survey.pdf"
   },
   {
     "citation": "D Bousbaine, LI Fisch, M London, P Bhagchandani, TB Rezende de Castro, M Mimee, **S Olesen**, BS Reis, D VanInsberghe, J Bortolatto, M Poyet, RW Cheloha, J Sidney, J Ling, A Gupta, TK Lu, A Sette, EJ Alm, JJ Moon, GD Victora, D Mucida, HL Ploegh, AM Bilate. Conserved Bacteroidetes antigen induces anti-inflammatory intestinal T lymphocytes. *Science* (2022).",
@@ -69,15 +69,15 @@
   },
   {
     "citation": "**SW Olesen**, N Endo, C Duvallet. Interpreting Covid-19 wastewater monitoring data from buildings to support disease mitigation. Proceedings: Public Health and Water Conference & Wastewater Disease Surveillance Summit. Cincinnati, OH. (March 21--24, 2022).",
-    "pdf": "/files/papers/2022-wef-olesen.pdf"
+    "pdf": "/files/2022-wef-olesen.pdf"
   },
   {
     "citation": "DS Sun, SM Kissler, S Kanjilal, **SW Olesen**, M Lipsitch, YH Grad. Analysis of multiple bacterial species and antibiotic classes reveals large variation in the association between seasonal antibiotic use and resistance. *PLOS Biology* (2022).",
     "doi": "10.1371/journal.pbio.3001579"
   },
   {
-    "citation": "**SW Olesen**. Polio and the early history of wastewater epidemiology. Biobot blog (2021).",
-    "pdf": "/files/papers/biobot-polio.pdf"
+    "citation": "Polio and the early history of wastewater epidemiology. Biobot blog (2021).",
+    "pdf": "/files/biobot-polio.pdf"
   },
   {
     "citation": "**SW Olesen**, S Kanjilal, SM Kissler, DS Sun, YH Grad. Racial/ethnic disparities in antibiotic use and healthcare utilization, 2016/2018. *medRxiv* (2021).",
@@ -85,14 +85,14 @@
   },
   {
     "citation": "Effective concentration: a future-proof approach to characterizing pathogen concentrations in wastewater. Biobot white paper (2022).",
-    "pdf": "/files/papers/2022-eff-conc.pdf"
+    "pdf": "/files/2022-eff-conc.pdf"
   },
   {
     "citation": "N Sharara, N Endo, C Duvallet, N Ghaeli, M Matus, J Heussner, **SW Olesen**, EJ Alm, PR Chai, TB Erickson. Wastewater network infrastructure in public health: applications and learnings from the COVID-19 pandemic. *PLOS Global Public Health* (2021).",
     "doi": "10.1371/journal.pgph.0000061"
   },
   {
-    "citation": "**SW Olesen**. Interpreting building-level Covid-19 wastewater monitoring data. Biobot white paper (2021).",
+    "citation": "Interpreting building-level Covid-19 wastewater monitoring data. Biobot white paper (2021).",
     "doi": "10.6084/m9.figshare.16587068",
     "pdf": "https://biobot.io/wp-content/uploads/2021/09/Interpreting_building-level_Covid-19_wastewater_monitoring_data.pdf"
   },
@@ -115,6 +115,10 @@
   {
     "citation": "A Zaman, T Qazi, P Pai, P Peters, S Nicolaysen, **SW Olesen**. Carriage rates of multidrug-resistant organisms among prospective stool donors. *The Lancet Infectious Diseases* (2021).",
     "doi": "10.1016/S1473-3099(21)00091-8"
+  },
+  {
+    "citation": "Processing 16S data: an informal primer about 16S rRNA amplicon data. Self-published (2021).",
+    "pdf": "/files/primer16s.pdf"
   },
   {
     "citation": "**SW Olesen**. Fecal microbiota transplantation \"donor effects\" are not clinically relevant for *Clostridioides difficile* infection. *Gastroenterology* (2020).",
@@ -143,7 +147,7 @@
   {
     "citation": "**SW Olesen**, Y Gerardin. Re-evaluating the evidence for fecal microbiota transplantation \"super-donors\" in inflammatory bowel disease. *Journal of Crohn's and Colitis* (2020).",
     "doi": "10.1093/ecco-jcc/jjaa170",
-    "pdf": "/files/papers/jjaa170.pdf"
+    "pdf": "/files/jjaa170.pdf"
   },
   {
     "citation": "AM Tsou, **SW Olesen**, EJ Alm, SB Snapper. 16S rRNA sequencing analysis: the devil is in the details. *Gut Microbes* (2020).",
@@ -151,7 +155,7 @@
   },
   {
     "citation": "**SW Olesen**, P Panchal, J Chen, S Budree, M Osman. Global disparities and underserved populations in fecal microbiota transplantation research. *The Lancet Gastroenterology & Hepatology* (2020).",
-    "pdf": "/files/papers/lancet-gastro-2020.pdf",
+    "pdf": "/files/lancet-gastro-2020.pdf",
     "doi": "10.1016/S2468-1253(19)30452-2"
   },
   {
@@ -217,7 +221,7 @@
   {
     "citation": "**SW Olesen**, ML Leier, EJ Alm, SA Kahn. Searching for superstool: maximizing the therapeutic potential of FMT. *Nature Reviews Gastroenterology & Hepatology* (2018).",
     "doi": "10.1038/s41575-018-0019-4",
-    "pdf": "/files/papers/superstool.pdf"
+    "pdf": "/files/superstool.pdf"
   },
   {
     "citation": "**SW Olesen**, C Duvallet, EJ Alm. dbOTU3: a new implementation of distribution-based OTU calling. *PLOS ONE* (2017).",
@@ -228,9 +232,13 @@
     "doi": "10.1177/0962280216688502"
   },
   {
+    "citation": "Quantitative modeling for microbial ecology and clinical trials. PhD thesis, MIT (2016).",
+    "url": "https://dspace.mit.edu/handle/1721.1/107277"
+  },
+  {
     "citation": "**SW Olesen**, EJ Alm. Dysbiosis is not an answer. *Nature Microbiology* (2016).",
     "doi": "10.1038/nmicrobiol.2016.228",
-    "pdf": "/files/papers/nmicrobiol2016228.pdf"
+    "pdf": "/files/nmicrobiol2016228.pdf"
   },
   {
     "citation": "SP Preheim, **SW Olesen**, A Materna, C Varadharajan, M Blackburn, J Friedman, J Rodriguez, H Hemond, EJ Alm. Surveys, simulations, and single-cell assays relate function and phylogeny in a lake ecosystem. *Nature Microbiology* (2016).",
@@ -247,6 +255,10 @@
   {
     "citation": "**SW Olesen**, SN Fejer, D Chakrabarti, DJ Wales. A left-handed building block self-assembles into right- and left-handed helices. *RSC Advances* (2013).",
     "doi": "10.1039/C3RA41813H"
+  },
+  {
+    "citation": "Coarse-grained models of chiral assemblies. MPhil thesis, University of Cambridge (2012).",
+    "pdf": "/files/olesen-2012-thesis.pdf"
   },
   {
     "citation": "D Bingemann, MR Allen, **SW Olesen**. Single molecules reveal the dynamics of heterogeneities in a polymer at the glass transition. *Journal of Chemical Physics* (2011).",
