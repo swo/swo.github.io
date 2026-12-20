@@ -45,7 +45,7 @@ for the 2020 play-offs.
 Before Covid-19, I was Scientific Director at
 [**OpenBiome**](http://www.openbiome.org), a non-profit stool bank based in
 Boston. OpenBiome provides material for fecal microbiota transplantation
-(FMT) for use in treating _C. difficile_ infection and for research.
+(FMT) for use in treating *C. difficile* infection and for research.
 
 ## Educational background
 

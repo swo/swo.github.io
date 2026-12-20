@@ -46,7 +46,6 @@ multi-match game, keep a game score and a match score. At the end of a
 100-point match, the match winner's game score goes up by the match
 score, a 100 point "game bonus", and 25 points per deal won ("box
 bonus").
-:::
 
 ## Oh hell
 
@@ -74,7 +73,6 @@ that number of points. If you go over, you lose one point per trick over
 the bid. If you go under, you lose 2 points per trick under the bid.
 *Hoyle*: Win the bid plus 10 if you exactly make the bid; zero
 otherwise. The last hand has no trump.
-:::
 
 ## Durak / Дурак
 
